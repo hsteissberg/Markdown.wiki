@@ -18,3 +18,4 @@ Scroll down till you get to markdown-pdf.headerTemplate. Click the pencil on the
 ![](https://github.com/hsteissberg/Markdown/blob/main/wiki_images/copy-to-setting.jpg)
 
 Once it is copied into setting, delete the <span class=’title’></span>. In its place put what you would like as the header.
+![](https://github.com/hsteissberg/Markdown/blob/main/wiki_images/replace-title.jpg)
